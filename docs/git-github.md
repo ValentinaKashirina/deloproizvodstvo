@@ -65,14 +65,14 @@ git log --oneline --graph --decorate
 Сначала создайте пустой репозиторий на GitHub, например:
 
 ```text
-https://github.com/USERNAME/deloproizvodstvo.git
+https://github.com/ValentinaKashirina/deloproizvodstvo.git
 ```
 
 Затем подключите его к локальному проекту:
 
 ```powershell
 git branch -M main
-git remote add origin https://github.com/USERNAME/deloproizvodstvo.git
+git remote add origin https://github.com/ValentinaKashirina/deloproizvodstvo.git
 git remote -v
 git push -u origin main
 ```
@@ -82,7 +82,7 @@ git push -u origin main
 Клонирование:
 
 ```powershell
-git clone https://github.com/USERNAME/deloproizvodstvo.git
+git clone https://github.com/ValentinaKashirina/deloproizvodstvo.git
 ```
 
 Получение сведений о внешних изменениях:

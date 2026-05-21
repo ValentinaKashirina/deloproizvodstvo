@@ -148,7 +148,7 @@ git log --oneline --graph --decorate
 Подключение внешнего репозитория выполняется командой:
 
 ```powershell
-git remote add origin https://github.com/USERNAME/deloproizvodstvo.git
+git remote add origin https://github.com/ValentinaKashirina/deloproizvodstvo.git
 ```
 
 Проверка подключенных удаленных репозиториев:
@@ -166,7 +166,7 @@ git push -u origin main
 Клонирование удаленного репозитория:
 
 ```powershell
-git clone https://github.com/USERNAME/deloproizvodstvo.git
+git clone https://github.com/ValentinaKashirina/deloproizvodstvo.git
 ```
 
 Просмотр изменений во внешнем репозитории:
@@ -213,7 +213,7 @@ git init
 git add .
 git commit -m "Initial project structure"
 git branch -M main
-git remote add origin https://github.com/USERNAME/deloproizvodstvo.git
+git remote add origin https://github.com/ValentinaKashirina/deloproizvodstvo.git
 git push -u origin main
 ```
 
