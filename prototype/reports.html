@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Отчет по исполнению</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Информационная система "Делопроизводство"</h1>
+    <div class="user">Пользователь: руководитель подразделения</div>
+  </header>
+  <main>
+    <nav aria-label="Разделы системы">
+      <a href="index.html">Документы</a>
+      <a href="card.html">Поручения</a>
+      <a href="#">Исполнители</a>
+      <a class="active" href="reports.html">Отчеты</a>
+      <a href="#">Справочники</a>
+    </nav>
+    <section>
+      <div class="toolbar">
+        <h2>Исполнение документов по подразделениям</h2>
+        <div class="actions"><input type="date" value="2026-05-01" aria-label="Начало"><input type="date" value="2026-05-31" aria-label="Конец"><button class="primary">Сформировать</button><button>Выгрузить в XLSX</button></div>
+      </div>
+      <div class="stats"><div class="stat"><strong>128</strong><span>Всего документов</span></div><div class="stat"><strong>34</strong><span>В работе</span></div><div class="stat"><strong>81</strong><span>Исполнено</span></div><div class="stat"><strong>13</strong><span>Просрочено</span></div></div>
+      <table><thead><tr><th>Подразделение</th><th class="num">Всего</th><th class="num">В работе</th><th class="num">Исполнено</th><th class="num">Просрочено</th><th colspan="2">Доля просроченных</th></tr></thead><tbody>
+<tr><td>Отдел продаж</td><td class="num">52</td><td class="num">15</td><td class="num">32</td><td class="num">5</td><td><div class="bar late-bar" style="width:38px"></div></td><td class="num">10 %</td></tr>
+<tr><td>Бухгалтерия</td><td class="num">34</td><td class="num">8</td><td class="num">23</td><td class="num">3</td><td><div class="bar late-bar" style="width:35px"></div></td><td class="num">9 %</td></tr>
+<tr><td>Юридический отдел</td><td class="num">24</td><td class="num">7</td><td class="num">13</td><td class="num">4</td><td><div class="bar late-bar" style="width:67px"></div></td><td class="num">17 %</td></tr>
+<tr><td>Канцелярия</td><td class="num">18</td><td class="num">4</td><td class="num">13</td><td class="num">1</td><td><div class="bar late-bar" style="width:22px"></div></td><td class="num">6 %</td></tr>
+      </tbody></table>
+    </section>
+  </main>
+</body>
+</html>

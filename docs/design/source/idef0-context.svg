@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640"><defs>
+<marker id="a" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L12,6 L0,11 z" fill="#333"/></marker>
+<marker id="o" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L12,7 L1,13" fill="none" stroke="#333" stroke-width="1.8"/></marker>
+<marker id="c" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="6" markerHeight="6"><circle cx="6" cy="6" r="4.5" fill="white" stroke="#333" stroke-width="1.5"/></marker>
+</defs><rect width="1100" height="640" fill="white"/><rect x="400" y="210" width="320" height="170" rx="0" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="560" y="279.7" font-family="Liberation Sans, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111" font-weight="bold">Вести делопроизводство</text>
+<text x="560" y="305.7" font-family="Liberation Sans, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#111" font-weight="bold">организации</text>
+<text x="700" y="368.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="end" fill="#111">А0</text>
+<polyline points="225,240 400,240" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="215" y="246.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="end" fill="#111">Входящие документы</text>
+<polyline points="225,295 400,295" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="215" y="290.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="end" fill="#111">Проекты исходящих</text>
+<text x="215" y="311.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="end" fill="#111">документов</text>
+<polyline points="225,350 400,350" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="215" y="345.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="end" fill="#111">Проекты внутренних</text>
+<text x="215" y="366.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="end" fill="#111">документов</text>
+<polyline points="720,240 880,240" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="890" y="235.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">Исполненные</text>
+<text x="890" y="256.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">документы</text>
+<polyline points="720,295 880,295" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="890" y="290.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">Отчёты</text>
+<text x="890" y="311.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">по документообороту</text>
+<polyline points="720,350 880,350" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="890" y="345.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">Дела, переданные</text>
+<text x="890" y="366.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">в архив</text>
+<polyline points="445,150 445,210" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="560,95 560,210" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="675,150 675,210" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="435" y="141.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Законодательство</text>
+<text x="560" y="81.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">ГОСТ Р 7.0.97</text>
+<text x="690" y="117.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Инструкция по</text>
+<text x="690" y="138.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">делопроизводству</text>
+<polyline points="430,440 430,380" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="430" y="464.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Секретарь</text>
+<polyline points="515,480 515,380" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="515" y="504.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Руководитель</text>
+<polyline points="600,440 600,380" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="600" y="464.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Исполнитель</text>
+<polyline points="685,480 685,380" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="685" y="504.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">ИС «Делопроизводство»</text>
+<text x="24" y="546.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">Цель: описать путь документа и найти шаги, которые возьмёт на себя система</text>
+<text x="24" y="573.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">Точка зрения: руководитель канцелярии</text>
+<rect x="4" y="4" width="1092" height="632" rx="0" fill="none" stroke="#222" stroke-width="1.8"/>
+<polyline points="4,592 1096,592" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="190,592 190,636" fill="none" stroke="#333" stroke-width="2"/>
+<polyline points="930,592 930,636" fill="none" stroke="#333" stroke-width="2"/>
+<text x="97" y="621.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Узел А-0</text>
+<text x="560.0" y="621.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Вести делопроизводство организации</text>
+<text x="1013" y="621.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Лист 1</text></svg>

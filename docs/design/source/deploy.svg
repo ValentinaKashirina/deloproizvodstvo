@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 985" width="1100" height="985"><defs>
+<marker id="a" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L12,6 L0,11 z" fill="#333"/></marker>
+<marker id="o" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L12,7 L1,13" fill="none" stroke="#333" stroke-width="1.8"/></marker>
+<marker id="c" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="6" markerHeight="6"><circle cx="6" cy="6" r="4.5" fill="white" stroke="#333" stroke-width="1.5"/></marker>
+</defs><rect width="1100" height="985" fill="white"/><path d="M30,30 l16,-16 h330 l-16,16 z M360,30 l16,-16 v130 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="30" y="30" width="330" height="130" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="195" y="57.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="195" y="80.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Рабочее место</text>
+<path d="M75,104 l16,-16 h235 l-16,16 z M310,104 l16,-16 v48 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="75" y="104" width="235" height="48" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="192" y="121.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111" font-style="italic">«executionEnvironment»</text>
+<text x="192" y="142.9" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Веб-браузер</text>
+<polyline points="195,160 195,232" fill="none" stroke="#333" stroke-width="2"/>
+<text x="207" y="201.9" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">HTTPS, порт 443</text>
+<path d="M30,248 l16,-16 h1030 l-16,16 z M1060,248 l16,-16 v232 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="30" y="248" width="1030" height="232" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="545" y="273.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="545" y="296.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Сервер приложений</text>
+<path d="M55,328 l16,-16 h970 l-16,16 z M1025,328 l16,-16 v138 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="55" y="328" width="970" height="138" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="540" y="351.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«executionEnvironment»</text>
+<text x="540" y="373.9" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111" font-weight="bold">Docker</text>
+<rect x="65.0" y="390.0" width="200" height="64" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="165" y="417.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Веб-сервер</text>
+<text x="165" y="438.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Nginx</text>
+<path d="M246.0,396.0 h8 l5,5 v11 h-13 z M254.0,396.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/>
+<rect x="315.0" y="390.0" width="200" height="64" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="415" y="417.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Приложение</text>
+<text x="415" y="438.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Django</text>
+<path d="M496.0,396.0 h8 l5,5 v11 h-13 z M504.0,396.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/>
+<rect x="565.0" y="390.0" width="200" height="64" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="665" y="417.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Очередь</text>
+<text x="665" y="438.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Redis</text>
+<path d="M746.0,396.0 h8 l5,5 v11 h-13 z M754.0,396.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/>
+<rect x="810.0" y="390.0" width="200" height="64" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="910" y="417.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Фоновые задачи</text>
+<text x="910" y="438.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Celery</text>
+<path d="M991.0,396.0 h8 l5,5 v11 h-13 z M999.0,396.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/>
+<polyline points="275,480 275,574" fill="none" stroke="#333" stroke-width="2"/>
+<text x="287" y="515.9" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">TCP, порт 5432</text>
+<text x="287" y="536.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">и HTTPS</text>
+<path d="M30,590 l16,-16 h490 l-16,16 z M520,590 l16,-16 v190 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="30" y="590" width="490" height="190" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="275" y="615.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="275" y="638.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Сервер данных</text>
+<path d="M50,672 l16,-16 h205 l-16,16 z M255,672 l16,-16 v96 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="50" y="672" width="205" height="96" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="152" y="690.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111" font-style="italic">«executionEnvironment»</text>
+<text x="152" y="710.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">PostgreSQL</text>
+<rect x="77.0" y="719.0" width="150" height="44" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="152" y="747.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">База данных</text>
+<path d="M208.0,725.0 h8 l5,5 v11 h-13 z M216.0,725.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/>
+<path d="M290,672 l16,-16 h205 l-16,16 z M495,672 l16,-16 v96 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="290" y="672" width="205" height="96" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="392" y="690.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111" font-style="italic">«executionEnvironment»</text>
+<text x="392" y="710.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">MinIO</text>
+<rect x="317.0" y="719.0" width="150" height="44" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="392" y="747.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Файлы</text>
+<path d="M448.0,725.0 h8 l5,5 v11 h-13 z M456.0,725.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/>
+<path d="M570,590 l16,-16 h135 l-16,16 z M705,590 l16,-16 v100 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="570" y="590" width="135" height="100" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="637" y="617.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="637" y="645.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Служба</text>
+<text x="637" y="666.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">каталогов</text>
+<polyline points="637,480 637,574" fill="none" stroke="#333" stroke-width="2"/>
+<text x="647" y="528.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">LDAPS</text>
+<path d="M740,590 l16,-16 h135 l-16,16 z M875,590 l16,-16 v100 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="740" y="590" width="135" height="100" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="807" y="617.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="807" y="645.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Почтовый</text>
+<text x="807" y="666.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">сервер</text>
+<polyline points="807,480 807,574" fill="none" stroke="#333" stroke-width="2"/>
+<text x="817" y="517.9" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">SMTP,</text>
+<text x="817" y="538.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">IMAP</text>
+<path d="M910,590 l16,-16 h135 l-16,16 z M1045,590 l16,-16 v100 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="910" y="590" width="135" height="100" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="977" y="617.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="977" y="645.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Оператор</text>
+<text x="977" y="666.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">ЭДО</text>
+<polyline points="977,480 977,574" fill="none" stroke="#333" stroke-width="2"/>
+<text x="987" y="528.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">HTTPS</text>
+<polyline points="275,780 275,849" fill="none" stroke="#333" stroke-width="2"/>
+<text x="287" y="820.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#111">SSH, каждую ночь</text>
+<path d="M30,865 l16,-16 h490 l-16,16 z M520,865 l16,-16 v108 l-16,16 z" fill="#E6EDF2" stroke="#33566F" stroke-width="1.8"/>
+<rect x="30" y="865" width="490" height="108" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<text x="275" y="889.2" font-family="Liberation Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#111" font-style="italic">«device»</text>
+<text x="275" y="912.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111" font-weight="bold">Сервер копий</text>
+<rect x="125.0" y="925.0" width="300" height="40" rx="2" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="275" y="951.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Архив копий</text>
+<path d="M406.0,931.0 h8 l5,5 v11 h-13 z M414.0,931.0 v5 h5" fill="white" stroke="#33566F" stroke-width="1.2"/></svg>

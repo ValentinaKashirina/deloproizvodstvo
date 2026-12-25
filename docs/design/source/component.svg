@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 985" width="1100" height="985"><defs>
+<marker id="a" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L12,6 L0,11 z" fill="#333"/></marker>
+<marker id="o" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L12,7 L1,13" fill="none" stroke="#333" stroke-width="1.8"/></marker>
+<marker id="c" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="6" markerHeight="6"><circle cx="6" cy="6" r="4.5" fill="white" stroke="#333" stroke-width="1.5"/></marker>
+</defs><rect width="1100" height="985" fill="white"/><rect x="300" y="10" width="245" height="30" rx="0" fill="#EEF1F4" stroke="#222" stroke-width="1.8"/>
+<rect x="300" y="40" width="500" height="95" rx="0" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="310" y="31.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111" font-weight="bold">Уровень представления</text>
+<rect x="385.0" y="56.0" width="330" height="64" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="550" y="94.7" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Веб-интерфейс</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="689.0" y="63.0" width="18" height="14"/><rect x="685.0" y="65.0" width="8" height="4"/><rect x="685.0" y="71.0" width="8" height="4"/></g>
+<polyline points="550,120 550,152" fill="none" stroke="#333" stroke-width="2"/>
+<path d="M536,168 a14,14 0 0 1 28,0" fill="none" stroke="#333" stroke-width="2"/>
+<circle cx="550" cy="172" r="9" fill="white" stroke="#222" stroke-width="2"/>
+<polyline points="550,181 550,262" fill="none" stroke="#333" stroke-width="2"/>
+<text x="575" y="176.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111">REST API</text>
+<rect x="20" y="205" width="225" height="30" rx="0" fill="#EEF1F4" stroke="#222" stroke-width="1.8"/>
+<rect x="20" y="235" width="1060" height="530" rx="0" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="30" y="226.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111" font-weight="bold">Уровень приложения</text>
+<rect x="400.0" y="262.0" width="300" height="60" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="550" y="298.6" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Контроллер запросов</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="674.0" y="269.0" width="18" height="14"/><rect x="670.0" y="271.0" width="8" height="4"/><rect x="670.0" y="277.0" width="8" height="4"/></g>
+<rect x="40.0" y="402.0" width="220" height="76" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="150" y="435.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль</text>
+<text x="150" y="457.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">поручений</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="234.0" y="409.0" width="18" height="14"/><rect x="230.0" y="411.0" width="8" height="4"/><rect x="230.0" y="417.0" width="8" height="4"/></g>
+<polyline points="440,322 440,362 150,362 150,402" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="300.0" y="402.0" width="220" height="76" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="410" y="435.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль</text>
+<text x="410" y="457.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">регистрации</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="494.0" y="409.0" width="18" height="14"/><rect x="490.0" y="411.0" width="8" height="4"/><rect x="490.0" y="417.0" width="8" height="4"/></g>
+<polyline points="510,322 510,372 410,372 410,402" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="570.0" y="402.0" width="220" height="76" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="680" y="435.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль поиска</text>
+<text x="680" y="457.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">и отчётов</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="764.0" y="409.0" width="18" height="14"/><rect x="760.0" y="411.0" width="8" height="4"/><rect x="760.0" y="417.0" width="8" height="4"/></g>
+<polyline points="590,322 590,372 680,372 680,402" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="835.0" y="402.0" width="220" height="76" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="945" y="435.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль доступа</text>
+<text x="945" y="457.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">и ролей</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="1029.0" y="409.0" width="18" height="14"/><rect x="1025.0" y="411.0" width="8" height="4"/><rect x="1025.0" y="417.0" width="8" height="4"/></g>
+<polyline points="660,322 660,362 945,362 945,402" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="415.0" y="541.0" width="640" height="62" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="735" y="578.6" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль доступа к данным</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="1029.0" y="548.0" width="18" height="14"/><rect x="1025.0" y="550.0" width="8" height="4"/><rect x="1025.0" y="556.0" width="8" height="4"/></g>
+<polyline points="450,478 450,541" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<polyline points="680,478 680,541" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<polyline points="945,478 945,541" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<polyline points="220,478 220,510 430,510 430,541" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="40.0" y="544.0" width="220" height="76" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="150" y="577.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль</text>
+<text x="150" y="599.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">уведомлений</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="234.0" y="551.0" width="18" height="14"/><rect x="230.0" y="553.0" width="8" height="4"/><rect x="230.0" y="559.0" width="8" height="4"/></g>
+<polyline points="120,478 120,544" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="40.0" y="667.0" width="220" height="76" rx="8" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="150" y="700.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Модуль</text>
+<text x="150" y="722.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">интеграции</text>
+<g fill="white" stroke="#33566F" stroke-width="1.3"><rect x="234.0" y="674.0" width="18" height="14"/><rect x="230.0" y="676.0" width="8" height="4"/><rect x="230.0" y="682.0" width="8" height="4"/></g>
+<polyline points="120,620 120,667" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="415" y="815" width="180" height="30" rx="0" fill="#EEF1F4" stroke="#222" stroke-width="1.8"/>
+<rect x="415" y="845" width="640" height="120" rx="0" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="425" y="836.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#111" font-weight="bold">Уровень данных</text>
+<path d="M560.0,877.0 a100.0,13 0 0 1 200,0 v58 a100.0,13 0 0 1 -200,0 z M560.0,877.0 a100.0,13 0 0 0 200,0" fill="#EAF3EC" stroke="#3D6B47" stroke-width="1.8"/>
+<text x="660" y="910.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">База данных</text>
+<text x="660" y="933.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">PostgreSQL</text>
+<path d="M820.0,877.0 a100.0,13 0 0 1 200,0 v58 a100.0,13 0 0 1 -200,0 z M820.0,877.0 a100.0,13 0 0 0 200,0" fill="#EAF3EC" stroke="#3D6B47" stroke-width="1.8"/>
+<text x="920" y="910.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Хранилище</text>
+<text x="920" y="933.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">файлов</text>
+<polyline points="660,603 660,864" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<polyline points="920,603 920,864" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/>
+<rect x="40" y="865" width="220" height="76" rx="30" fill="#F2F2F2" stroke="#555" stroke-width="1.8"/>
+<text x="150" y="898.4" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">Внешние</text>
+<text x="150" y="920.9" font-family="Liberation Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#111">системы</text>
+<polyline points="150,743 150,865" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#o)"/></svg>

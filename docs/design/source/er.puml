@@ -1,0 +1,104 @@
+@startuml
+!include style.iuml
+hide circle
+skinparam linetype ortho
+skinparam nodesep 55
+skinparam ranksep 55
+entity "role" as role { 
+ * id : int <<PK>>
+ --
+ * name : varchar(50)
+ * permissions : jsonb
+}
+entity "department" as dep {
+ * id : int <<PK>>
+ --
+ * name : varchar(200)
+}
+entity "user" as usr {
+ * id : int <<PK>>
+ --
+ * full_name : varchar(150)
+ * email : varchar(254)
+ * role_id : int <<FK>>
+ * department_id : int <<FK>>
+ * is_active : boolean
+}
+entity "correspondent" as cor {
+ * id : int <<PK>>
+ --
+ * name : varchar(255)
+ inn : varchar(12)
+ email : varchar(254)
+}
+entity "case_file" as cas {
+ * id : int <<PK>>
+ --
+ * case_index : varchar(20)
+ * title : varchar(255)
+ * storage_years : int
+}
+entity "status" as st {
+ * id : int <<PK>>
+ --
+ * name : varchar(50)
+}
+entity "document" as doc {
+ * id : bigint <<PK>>
+ --
+ registration_number : varchar(30) <<UK>>
+ * type : varchar(10)
+ kind : varchar(50)
+ sender_number : varchar(50)
+ delivery_method : varchar(50)
+ * subject : varchar(500)
+ * created_at : timestamp
+ registered_at : timestamp
+ due_date : date
+ * status_id : int <<FK>>
+ * author_id : int <<FK>>
+ * department_id : int <<FK>>
+ correspondent_id : int <<FK>>
+ case_file_id : int <<FK>>
+}
+entity "assignment" as asg {
+ * id : bigint <<PK>>
+ --
+ * document_id : bigint <<FK>>
+ * manager_id : int <<FK>>
+ * assignee_id : int <<FK>>
+ * resolution : text
+ * due_date : date
+ result : text
+ completed_at : timestamp
+}
+entity "attachment" as att {
+ * id : bigint <<PK>>
+ --
+ * document_id : bigint <<FK>>
+ * file_name : varchar(255)
+ * storage_path : varchar(500)
+ * sha256 : char(64)
+}
+entity "document_history" as his {
+ * id : bigint <<PK>>
+ --
+ * document_id : bigint <<FK>>
+ * user_id : int <<FK>>
+ * action : varchar(255)
+ * created_at : timestamp
+}
+role ||--o{ usr
+dep ||--o{ usr
+usr ||--o{ doc
+dep ||--o{ doc
+cor |o--o{ doc
+st ||--o{ doc
+cas |o--o{ doc
+doc ||--o{ asg
+doc ||--o{ att
+doc ||--o{ his
+usr ||--o{ asg
+usr ||--o{ asg
+usr ||--o{ his
+@enduml

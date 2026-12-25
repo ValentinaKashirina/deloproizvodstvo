@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 985" width="1160" height="985"><defs>
+<marker id="a" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L12,6 L0,11 z" fill="#333"/></marker>
+<marker id="o" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="9" markerHeight="9" orient="auto"><path d="M1,1 L12,7 L1,13" fill="none" stroke="#333" stroke-width="1.8"/></marker>
+<marker id="c" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="6" markerHeight="6"><circle cx="6" cy="6" r="4.5" fill="white" stroke="#333" stroke-width="1.5"/></marker>
+</defs><rect width="1160" height="985" fill="white"/><rect x="5" y="5" width="1150" height="58" rx="0" fill="#EEF1F4" stroke="#33566F" stroke-width="1.8"/>
+<text x="580" y="41.0" font-family="Liberation Sans, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Корреспондент</text>
+<rect x="5" y="110" width="1150" height="855" rx="0" fill="white" stroke="#33566F" stroke-width="1.8"/>
+<rect x="5" y="110" width="40" height="855" rx="0" fill="#DCE8F0" stroke="#33566F" stroke-width="1.8"/>
+<g transform="translate(25,537.5) rotate(-90)">
+<text x="0" y="7.0" font-family="Liberation Sans, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#111" font-weight="bold">Организация</text>
+</g>
+<rect x="45" y="110" width="1110" height="320" rx="0" fill="none" stroke="#33566F" stroke-width="1.8"/>
+<rect x="45" y="110" width="34" height="320" rx="0" fill="#EEF4F8" stroke="#33566F" stroke-width="1.8"/>
+<g transform="translate(62,270.0) rotate(-90)">
+<text x="0" y="6.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Секретарь</text>
+</g>
+<rect x="45" y="430" width="1110" height="215" rx="0" fill="none" stroke="#33566F" stroke-width="1.8"/>
+<rect x="45" y="430" width="34" height="215" rx="0" fill="#EEF4F8" stroke="#33566F" stroke-width="1.8"/>
+<g transform="translate(62,537.5) rotate(-90)">
+<text x="0" y="6.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Руководитель</text>
+</g>
+<rect x="45" y="645" width="1110" height="320" rx="0" fill="none" stroke="#33566F" stroke-width="1.8"/>
+<rect x="45" y="645" width="34" height="320" rx="0" fill="#EEF4F8" stroke="#33566F" stroke-width="1.8"/>
+<g transform="translate(62,805.0) rotate(-90)">
+<text x="0" y="6.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Исполнитель</text>
+</g>
+<circle cx="115" cy="200" r="20" fill="white" stroke="#222" stroke-width="2"/>
+<rect x="105" y="193" width="20" height="14" fill="white" stroke="#222" stroke-width="1.5"/><polyline points="105,193 115,201 125,193" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="84" y="244.2" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#111">Документ</text>
+<text x="84" y="263.0" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#111">поступил</text>
+<polyline points="115,63 115,180" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#o)" marker-start="url(#c)"/>
+<polyline points="135,200 172,200" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="172.0" y="163.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="250" y="195.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Проверить</text>
+<text x="250" y="216.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">оформление</text>
+<polyline points="328,200 368,200" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="395,173.0 422.0,200 395,227.0 368.0,200" fill="#FFF7E6" stroke="#9A6A12" stroke-width="1.8"/>
+<text x="395" y="211.9" font-family="Liberation Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">×</text>
+<text x="395" y="159.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">Оформлен верно?</text>
+<polyline points="422,200 482,200" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="450" y="191.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">да</text>
+<rect x="482.0" y="163.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="560" y="195.9" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">Зарегистрировать</text>
+<text x="560" y="216.0" font-family="Liberation Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#111">документ</text>
+<polyline points="395,227 395,303" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="410" y="260.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#111">нет</text>
+<rect x="317.0" y="303.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="395" y="335.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Вернуть</text>
+<text x="395" y="356.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">отправителю</text>
+<polyline points="317,340 260,340" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="238" cy="340" r="20" fill="white" stroke="#222" stroke-width="4"/>
+<text x="238" y="387.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">Документ возвращён</text>
+<polyline points="560,237 560,445 152,445 152,498" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="87.0" y="498.0" width="130" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="152" y="530.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Рассмотреть</text>
+<text x="152" y="551.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">документ</text>
+<polyline points="217,535 235,535" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="262,508.0 289.0,535 262,562.0 235.0,535" fill="#FFF7E6" stroke="#9A6A12" stroke-width="1.8"/>
+<text x="262" y="546.9" font-family="Liberation Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">×</text>
+<text x="262" y="589.2" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">Нужно</text>
+<text x="262" y="608.0" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">исполнение?</text>
+<polyline points="289,535 342,535" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="311" y="527.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">да</text>
+<polyline points="262,508 262,468 1010,468 1010,237" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="272" y="493.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#111">нет</text>
+<rect x="342.0" y="498.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="420" y="520.1" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Назначить</text>
+<text x="420" y="541.3" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">исполнителя</text>
+<text x="420" y="562.5" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">и срок</text>
+<polyline points="420,572 420,723" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="342.0" y="723.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="420" y="755.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Выполнить</text>
+<text x="420" y="776.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">поручение</text>
+<polyline points="498,760 562,760" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562.0" y="723.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="640" y="755.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Внести</text>
+<text x="640" y="776.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">результат</text>
+<polyline points="640,723 640,572" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562.0" y="498.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="640" y="530.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Проверить</text>
+<text x="640" y="551.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">результат</text>
+<polyline points="718,535 793,535" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="820,508.0 847.0,535 820,562.0 793.0,535" fill="#FFF7E6" stroke="#9A6A12" stroke-width="1.8"/>
+<text x="820" y="546.9" font-family="Liberation Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">×</text>
+<text x="835" y="578.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#111">Принят?</text>
+<polyline points="820,562 820,865 440,865 440,797" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="805" y="602.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="end" fill="#111">нет</text>
+<polyline points="820,508 820,237" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="832" y="405.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#111">да</text>
+<rect x="742.0" y="163.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="820" y="195.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Отправить</text>
+<text x="820" y="216.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">ответ</text>
+<polyline points="820,163 820,65" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#o)" marker-start="url(#c)"/>
+<polyline points="898,200 932,200" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="932.0" y="163.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="1010" y="195.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Списать</text>
+<text x="1010" y="216.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">в дело</text>
+<polyline points="1088,200 1104,200" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="1126" cy="200" r="20" fill="white" stroke="#222" stroke-width="4"/>
+<text x="1149" y="258.2" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="end" fill="#111">Работа</text>
+<text x="1149" y="277.0" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="end" fill="#111">завершена</text>
+<polyline points="362,818 362,900 268,900" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="362" cy="800" r="19" fill="white" stroke="#222" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="362" cy="800" r="14" fill="white" stroke="#222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="362,790 362,800 369,804" fill="none" stroke="#333" stroke-width="1.8"/>
+<text x="350" y="849.6" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="end" fill="#111">Срок близко</text>
+<rect x="112.0" y="863.0" width="156" height="74" rx="12" fill="#F4F8FB" stroke="#33566F" stroke-width="1.8"/>
+<text x="190" y="895.7" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">Получить</text>
+<text x="190" y="916.9" font-family="Liberation Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#111">напоминание</text>
+<polyline points="190,863 190,800" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="190" cy="778" r="20" fill="white" stroke="#222" stroke-width="4"/>
+<text x="190" y="731.2" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">Напоминание</text>
+<text x="190" y="750.0" font-family="Liberation Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#111">получено</text></svg>

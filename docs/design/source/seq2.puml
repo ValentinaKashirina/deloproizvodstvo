@@ -1,0 +1,44 @@
+@startuml
+!include style.iuml
+hide footbox
+actor "Исполнитель" as I
+actor "Руководитель" as R
+participant "Веб-\nинтерфейс" as UI
+participant "Модуль\nпоручений" as ASG
+database "База\nданных" as DB
+participant "Модуль\nуведомлений" as N
+loop каждый рабочий день
+ N -> DB : найти поручения\nс близким сроком
+ DB -->> N : список поручений
+ N ->> I : напоминание о сроке
+end
+I -> UI : вводит результат\nи файл
+activate UI
+UI -> ASG : отчитаться(\nпоручение, результат)
+activate ASG
+ASG -> DB : сохранить результат,\nстатус «Исполнен»
+DB -->> ASG : готово
+ASG ->> N : результат на проверку
+N ->> R : письмо о проверке
+ASG -->> UI : статус обновлён
+deactivate ASG
+UI -->> I : подтверждение
+deactivate UI
+R -> UI : открывает результат
+activate UI
+alt результат принят
+ UI -> ASG : принять(поручение)
+ activate ASG
+ ASG -> DB : статус «Закрыт»
+ ASG -->> UI : готово
+else нужна доработка
+ UI -> ASG : вернуть(\nпоручение, причина)
+ ASG -> DB : статус «В работе»
+ ASG ->> N : поручение возвращено
+ N ->> I : письмо с причиной
+ ASG -->> UI : готово
+ deactivate ASG
+end
+UI -->> R : показывает\nновый статус
+deactivate UI
+@enduml

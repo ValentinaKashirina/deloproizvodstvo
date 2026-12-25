@@ -1,0 +1,92 @@
+@startuml
+!include style.iuml
+skinparam classAttributeIconSize 0
+skinparam nodesep 34
+skinparam ranksep 46
+hide circle
+class "Дело" as CF {
+ - индекс: string
+ - заголовок: string
+ - срокХранения: int
+}
+abstract class "Документ" as D {
+ - id: int
+ - регНомер: string
+ - тема: string
+ - датаРегистрации: DateTime
+ - срок: Date
+ - статус: СтатусДокумента
+ + зарегистрировать()
+ + изменитьСтатус(новый)
+ + просрочен(): bool
+ + списатьВДело(дело)
+}
+enum "СтатусДокумента" as ST <<enumeration>> {
+ Создан
+ Зарегистрирован
+ НазначенИсполнитель
+ ВРаботе
+ Исполнен
+ Закрыт
+ Архивирован
+}
+class "ВходящийДокумент" as DI {
+ - номерОтправителя: string
+}
+class "ИсходящийДокумент" as DO {
+ - способОтправки: string
+ + отправить()
+}
+class "ВнутреннийДокумент" as DN {
+ - вид: string
+}
+class "Корреспондент" as C {
+ - название: string
+ - инн: string
+}
+class "ФайлДокумента" as F {
+ - имя: string
+ - контрольнаяСумма: string
+ + скачать()
+}
+class "Поручение" as P {
+ - резолюция: string
+ - срок: Date
+ - результат: string
+ + принятьВРаботу()
+ + отчитаться(текст)
+ + вернуть(причина)
+}
+class "ЗаписьИстории" as H {
+ - действие: string
+ - время: DateTime
+}
+class "Сотрудник" as U {
+ - фио: string
+ - почта: string
+ + войти()
+ + имеетПраво(действие): bool
+}
+class "Роль" as R {
+ - название: string
+ - права: string[*]
+}
+class "Подразделение" as DEP {
+ - название: string
+}
+CF "0..1" o-right- "0..*" D
+D .right.> ST
+D "1" *-up- "0..*" F
+D "1" *-up- "0..*" P
+D "1" *-up- "0..*" H
+P "0..*" -up- "1" U : исполняет
+P "0..*" -up- "1" U : назначает
+H "0..*" -up- "1" U : выполняет
+U "0..*" -up- "1" R
+U "1..*" -up-o "1" DEP
+D <|-- DI
+D <|-- DO
+D <|-- DN
+DI "0..*" -- "1" C : отправитель
+DO "0..*" -- "1" C : получатель
+@enduml

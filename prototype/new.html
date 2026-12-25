@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация документа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Информационная система "Делопроизводство"</h1>
+    <div class="user">Пользователь: специалист канцелярии</div>
+  </header>
+  <main>
+    <nav aria-label="Разделы системы">
+      <a class="active" href="index.html">Документы</a>
+      <a href="card.html">Поручения</a>
+      <a href="#">Исполнители</a>
+      <a href="reports.html">Отчеты</a>
+      <a href="#">Справочники</a>
+    </nav>
+    <section>
+      <div class="toolbar"><h2>Регистрация документа</h2></div>
+      <form class="panel form" action="card.html">
+        <label>Тип документа<select><option>Входящий</option><option>Исходящий</option><option>Внутренний</option></select></label>
+        <label>Регистрационный номер<input value="Присвоит система" disabled></label>
+        <label class="wide">Тема<input required value="Запрос коммерческого предложения"></label>
+        <label>Корреспондент<input value="ООО «Вектор»"></label>
+        <label>Номер и дата отправителя<input value="114 от 18.05.2026"></label>
+        <label>Подразделение<select><option>Отдел продаж</option><option>Бухгалтерия</option><option>Юридический отдел</option><option>Канцелярия</option></select></label>
+        <label>Дело по номенклатуре<select><option>02-05 Переписка с клиентами</option><option>01-03 Приказы</option></select></label>
+        <label class="wide">Файл документа<input type="file"></label>
+        <div class="actions wide"><button class="primary">Зарегистрировать</button><a class="button" href="index.html">Отмена</a></div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

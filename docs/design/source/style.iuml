@@ -1,0 +1,50 @@
+skinparam shadowing false
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 14
+skinparam backgroundColor white
+skinparam ArrowColor #333333
+skinparam ArrowFontSize 13
+skinparam roundcorner 6
+skinparam class {
+ BackgroundColor #F4F8FB
+ BorderColor #33566F
+ HeaderBackgroundColor #DCE8F0
+}
+skinparam state {
+ BackgroundColor #F4F8FB
+ BorderColor #33566F
+}
+skinparam activity {
+ BackgroundColor #F4F8FB
+ BorderColor #33566F
+ DiamondBackgroundColor #FFF7E6
+ DiamondBorderColor #9A6A12
+}
+skinparam usecase {
+ BackgroundColor #F4F8FB
+ BorderColor #33566F
+}
+skinparam component {
+ BackgroundColor #F4F8FB
+ BorderColor #33566F
+}
+skinparam node {
+ BackgroundColor #FFFFFF
+ BorderColor #33566F
+}
+skinparam artifact {
+ BackgroundColor #F4F8FB
+ BorderColor #33566F
+}
+skinparam database {
+ BackgroundColor #EAF3EC
+ BorderColor #3D6B47
+}
+skinparam sequence {
+ ParticipantBackgroundColor #DCE8F0
+ ParticipantBorderColor #33566F
+ LifeLineBorderColor #888888
+ LifeLineBackgroundColor #F4F8FB
+}
+skinparam noteBackgroundColor #FFFBEA
+skinparam noteBorderColor #B59B4A

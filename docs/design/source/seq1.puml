@@ -1,0 +1,46 @@
+@startuml
+!include style.iuml
+hide footbox
+actor "Секретарь" as S
+actor "Руководитель" as R
+participant "Веб-\nинтерфейс" as UI
+participant "Модуль\nрегистрации" as REG
+participant "Модуль\nпоручений" as ASG
+database "База\nданных" as DB
+participant "Модуль\nуведомлений" as N
+S -> UI : заполняет карточку
+activate UI
+UI -> REG : создать\nДокумент(данные)
+activate REG
+REG -> REG : проверить\nреквизиты
+alt реквизиты заполнены верно
+ REG -> DB : получить следующий номер
+ activate DB
+ DB -->> REG : номер
+ REG -> DB : сохранить документ и историю
+ DB -->> REG : документ сохранён
+ deactivate DB
+ REG ->> N : документ зарегистрирован
+ N ->> R : письмо о новом документе
+ REG -->> UI : карточка с номером
+ UI -->> S : показывает номер
+else есть ошибки
+ REG -->> UI : список ошибок
+ deactivate REG
+ UI -->> S : подсвечивает поля
+end
+deactivate UI
+R -> UI : выбирает\nисполнителя и срок
+activate UI
+UI -> ASG : создатьПоручение(\n документ, исполнитель, срок)
+activate ASG
+ASG -> DB : сохранить\nпоручение и статус
+activate DB
+DB -->> ASG : поручение сохранено
+deactivate DB
+ASG ->> N : поручение назначено
+ASG -->> UI : статус «Назначен исполнитель»
+deactivate ASG
+UI -->> R : подтверждение
+deactivate UI
+@enduml
